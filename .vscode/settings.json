@@ -1,0 +1,5 @@
+{
+"python.defaultInterpreterPath": "${workspaceFolder}\\.venv311\\Scripts\\python.exe",
+"jupyter.jupyterServerType": "local",
+"python.terminal.activateEnvironment": true
+}
